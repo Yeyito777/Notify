@@ -118,7 +118,7 @@ load_shared(void)
 
 	stack.font = open_font(font_size);
 	if (!stack.font) {
-		fprintf(stderr, "notify: can't open font\n");
+		fprintf(stderr, "notify-send: can't open font\n");
 		return 0;
 	}
 
@@ -567,8 +567,8 @@ static void
 usage(void)
 {
 	fprintf(stderr,
-	    "Usage: notify [options] \"message\"\n"
-	    "       notify -d\n"
+	    "Usage: notify-send [options] \"message\"\n"
+	    "       notify-send -d\n"
 	    "\n"
 	    "Options:\n"
 	    "  -d,  --daemon              Run as notification daemon\n"
@@ -627,7 +627,7 @@ main(int argc, char *argv[])
 		} else if (argv[i][0] != '-') {
 			message = argv[i];
 		} else {
-			fprintf(stderr, "notify: unknown option: %s\n", argv[i]);
+			fprintf(stderr, "notify-send: unknown option: %s\n", argv[i]);
 			usage();
 			return 1;
 		}
@@ -640,7 +640,7 @@ main(int argc, char *argv[])
 
 	dpy = XOpenDisplay(NULL);
 	if (!dpy) {
-		fprintf(stderr, "notify: can't open display\n");
+		fprintf(stderr, "notify-send: can't open display\n");
 		return 1;
 	}
 

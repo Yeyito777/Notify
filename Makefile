@@ -7,7 +7,7 @@ LIBS = $(shell pkg-config --libs xft fontconfig x11)
 
 SRC = notify.c
 OBJ = $(SRC:.c=.o)
-BIN = notify
+BIN = notify-send
 
 all: $(BIN)
 

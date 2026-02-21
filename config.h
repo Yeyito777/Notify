@@ -8,7 +8,7 @@ static const char *fg_color     = "#ffffff";      /* white */
 
 /* Font */
 static const char *font_name = "monospace";
-static const int font_size   = 18;
+static const int font_size   = 22;
 
 /* Geometry */
 static const int border_width = 2;
